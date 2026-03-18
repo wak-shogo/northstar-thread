@@ -1,0 +1,16 @@
+{
+  "name": "northstar-thread",
+  "version": "1.0.0",
+  "description": "Strategy, needs, initiatives, and progress in one connected workspace.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^4.21.2"
+  }
+}
